@@ -1,0 +1,11 @@
+Dataset Name:
+Brazilian E-Commerce Public Dataset by Olist
+
+Source:
+Kaggle
+
+Link:
+https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce
+
+Usage:
+The dataset was used for Power BI dashboard development, including data cleaning, modelling, KPI creation, and business analysis.
